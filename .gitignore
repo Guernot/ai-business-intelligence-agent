@@ -1,0 +1,7 @@
+.env
+.env.*
+output/
+*.sqlite
+*.sqlite-journal
+node_modules/
+.DS_Store
