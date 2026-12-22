@@ -1,5 +1,11 @@
 # AI Business Intelligence Agent
 
+> **Portfolio case study** · [View the full portfolio](https://guernot.github.io/#case-bi) · [BI agent demo](https://guernot.github.io/ai-business-intelligence-agent/)
+>
+> **Business challenge:** Evidence-first answers to business questions  
+> **Demonstration:** Bounded bilingual questions, read-only local SQL and independently reconciled browser analytics.  
+> **Synthetic reference:** 8 analysis intents · 1,575 SQL/browser parity cases · 24 tests
+
 **Revenue Operations · FP&A · Natural-language analysis · SQLite · REST API · Optional LLM function calling**
 
 An independent, evidence-first portfolio project by Guernot Exantus. It turns bounded business questions into repeatable analytics, produces deterministic KPI calculations and recommendations, and exposes the query plan, source tables, parameters and result rows behind every conclusion.
